@@ -246,4 +246,50 @@ export class LoginComponent implements OnInit {
 Berikut adalah tampilan dari login : 
 ![2](https://user-images.githubusercontent.com/62317015/88687041-f69f9180-d121-11ea-8139-298f511709db.PNG)
 
-## 6
+Setelah itu kita membuat UI dari halaman buku. Tambahkan kode pada file ```buku.component.html``` seperti berikut :
+```html
+<div class="container">
+  <button class="btn-tambah" mat-raised-button color="primary" (click)="tambahBuku()">Tambah Pesanan</button>
+  <mat-card>
+      <mat-card-content>
+          <mat-list>
+              <mat-list-item >
+                  <img matListAvatar src="assets/book2.png" alt="...">
+                  <h3 matLine>Matematika Cerdas 1A</h3>
+                  <p matLine>
+                    <span>Karya Cipta Media</span>           
+                  </p>  
+                  <p matLine>
+                    <span>Rp. 20000</span>           
+                  </p>                
+                 
+                  <button mat-icon-button [matMenuTriggerFor]="menu" aria-label="Example icon-button with a menu">
+                    <mat-icon>more_vert</mat-icon>
+                  </button>
+                  <mat-menu #menu="matMenu">
+                    <button mat-menu-item>
+                      <mat-icon>details</mat-icon>
+                      <span>Detail</span>
+                    </button>
+                    <button mat-menu-item>
+                      <mat-icon>edit</mat-icon>
+                      <span>Edit</span>
+                    </button>
+                    <button mat-menu-item>
+                      <mat-icon>delete</mat-icon>
+                      <span>Delete</span>
+                    </button>
+                  </mat-menu>
+              </mat-list-item>
+          </mat-list>
+      </mat-card-content>
+  </mat-card>
+</div> 
+```
+Berikut adalah tampilan dari halaman buku : 
+![3](https://user-images.githubusercontent.com/62317015/88689015-310a2e00-d124-11ea-8509-3fcdc71ee578.PNG)
+
+## NOTE : 
+Untuk back-end saya masih mengalami masalah, sehingga data tidak dapat memanggil data yang ada pada database
+
+![4](https://user-images.githubusercontent.com/62317015/88691233-cd353480-d126-11ea-8788-d7b0224e88dd.PNG)
